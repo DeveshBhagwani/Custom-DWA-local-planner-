@@ -1,0 +1,13 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
